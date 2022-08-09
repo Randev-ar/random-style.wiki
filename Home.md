@@ -1,4 +1,2 @@
-# random-style
-
 ## Instalación
 `<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Randev-ar/random-style/dist/css/main.css">`
