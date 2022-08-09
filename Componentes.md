@@ -1,4 +1,4 @@
-## breadcrumb
+## Breadcrumb
 
 <img width="1191" alt="breadcrumb" src="https://user-images.githubusercontent.com/57472490/183731664-4a7b4f4c-89f0-4644-8a74-9f37d9f7852a.png">
 
@@ -11,4 +11,11 @@
     </li>
   </ol>
 </nav>
+```
+
+## Buttons
+```
+<button className="boton--e bg--primary">
+  <span>Primary</span>
+</button>
 ```
