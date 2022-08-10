@@ -42,7 +42,8 @@ JS | No avaiable yet
 Para obtener la CDN de otras versiones, debes reemplazar `version` por el código correspondiente:
 
 > `https://cdn.jsdelivr.net/gh/Randev-ar/random-style@version/dist/css/main.css`
-> - Ejemplo:
-> `https://cdn.jsdelivr.net/gh/Randev-ar/random-style@v1.0.0/dist/css/main.css`
-> `https://cdn.jsdelivr.net/gh/Randev-ar/random-style@v1.0.0-alpha/dist/css/main.css`
+>
+> Ejemplo:
+> - `https://cdn.jsdelivr.net/gh/Randev-ar/random-style@v1.0.0/dist/css/main.css`
+> - `https://cdn.jsdelivr.net/gh/Randev-ar/random-style@v1.0.0-alpha/dist/css/main.css`
 
