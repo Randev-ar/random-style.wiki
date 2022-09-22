@@ -21,7 +21,7 @@ Get started by including random-style production-ready CSS and JavaScript via CD
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bootstrap demo</title>
+    <title>Randev Style demo</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Randev-ar/random-style/dist/css/main.css">
   </head>
   <body>
