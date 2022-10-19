@@ -1,1 +1,1 @@
-* **Fernando Javier Tejerina** - _Redes_ -> [GitHub](https://github.com/fertejerina) - [Linkedin](https://www.linkedin.com/in/fernando-javier-tejerina-904b48234/)
+* **Fernando Javier Tejerina**  -> [GitHub](https://github.com/fertejerina) - [Linkedin](https://www.linkedin.com/in/fernando-javier-tejerina-904b48234/)
