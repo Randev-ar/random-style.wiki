@@ -1,2 +1,2 @@
-* **Galvez,Gabriel Guillermo** -> [Github](https://github.com/GabrielGalvez) - [Linkedin](www.linkedin.com/in/gabogalvezok)
+* **Galvez,Gabriel Guillermo** -> [Github](https://github.com/GabrielGalvez) - [Linkedin](https://www.linkedin.com/in/gabogalvezok/)
 * **Tejerina, Fernando Javier**  -> [GitHub](https://github.com/fertejerina) - [Linkedin](https://www.linkedin.com/in/fernando-javier-tejerina-904b48234/)
